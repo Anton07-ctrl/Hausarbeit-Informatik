@@ -4,7 +4,9 @@
 
 ## Die ersten Computer 1945
 
+
 ## Die Entwicklung der Röhren-Computer
+Röhren-Computer wurden auch irgendwann entwickelt.
 
 ## Die Entwicklung der Transistoren
 
