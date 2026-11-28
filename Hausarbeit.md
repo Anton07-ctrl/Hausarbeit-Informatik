@@ -3,6 +3,7 @@
 ## Einleitung
 
 ## Die ersten Computer 1945
+Konrad Suse war sehr wichtig.
 
 ## Die Entwicklung der Röhren-Computer
 
