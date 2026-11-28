@@ -10,8 +10,6 @@
 
 ## Die Entwicklung der integrierten Schaltkreise und co.
 
-## Die Zeit der mobilen Endgeräte
-
 ## Zusammenfassung
 
 ## Literatur
